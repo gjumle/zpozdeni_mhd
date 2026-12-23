@@ -957,7 +957,7 @@
 12732,"Letovice, u školy",49.544002,16.58357
 12734,"Letovice, Zábludov",49.540562,16.546412
 12735,"Letovice, Zboněk",49.522485,16.586399
-12736,"Letovice, železniční stanice",49.556759,16.571466
+12736,"Letovice, železniční stanice",49.556707,16.571458
 12737,Míchov,49.525262,16.613995
 12738,Pamětice,49.548285,16.646305
 12739,"Pamětice, samota",49.547017,16.641407
@@ -1115,7 +1115,7 @@
 13136,Moravské Knínice,49.293165,16.503428
 13137,"Moravské Knínice, Podhájí",49.292659,16.477429
 13138,"Rozdrojovice, Na dědině",49.25517,16.510942
-13139,"Rozdrojovice, Obecnice",49.252937,16.512518
+13139,"Rozdrojovice, Obecnice",49.252704,16.51272
 13140,"Rozdrojovice, rekreační středisko",49.248168,16.519248
 13141,"Rozdrojovice, rozcestí přehrada",49.250282,16.515923
 13143,"Kuřim, železniční stanice",49.300545,16.534038
@@ -1163,7 +1163,7 @@
 13269,"Veverská Bítýška, sídliště",49.269902,16.433448
 13301,Březina,49.321472,16.422928
 13302,Heroltice,49.311648,16.412858
-13303,"Heroltice, rozcestí",49.319203,16.416328
+13303,"Heroltice, rozcestí",49.319008,16.415872
 13304,Hluboké Dvory,49.382973,16.514133
 13306,"Hradčany, železniční stanice",49.33351,16.438056
 13307,Hradčany,49.328232,16.441969
@@ -1254,7 +1254,7 @@
 13448,Katov,49.332765,16.280015
 13449,Křižínkov,49.324868,16.26985
 13450,Lubné,49.353712,16.27528
-13452,"Nelepeč, Žernůvka",49.333125,16.387765
+13452,"Nelepeč, Žernůvka",49.333149,16.38814
 13453,Níhov,49.342059,16.258953
 13454,"Níhov, železniční stanice",49.336299,16.270163
 13455,"Kuřimská Nová Ves, Prosatín, rozcestí",49.33912,16.294157
@@ -1358,6 +1358,7 @@
 13742,"Bystřice nad Pern., aut. nádr.",49.526292,16.26056
 13801,"Rozsochy, železniční stanice",49.537385,16.195122
 14007,"Ivančice, Řeznovice, hřbitov",49.084377,16.314684
+14009,"Branišovice, Kanada",48.966052,16.430278
 14010,"Branišovice, pošta",48.961796,16.428626
 14011,"Branišovice, státní silnice",48.959135,16.429386
 14012,"Kubšice, křižovatka",49.001998,16.408543
@@ -1500,7 +1501,7 @@
 14357,Trboušany,49.049142,16.46398
 14358,"Trboušany, rozc.",49.044838,16.471218
 14359,"Zbraslav, u kostela",49.22247,16.29316
-14360,"Dolní Kounice, Nové Kounice",49.078364,16.441067
+14360,"Dolní Kounice, Nové Kounice",49.078193,16.442358
 14361,"Dolní Kounice, u Machových",49.074762,16.447513
 14364,Vysoké Popovice,49.182835,16.287003
 14401,"Křoví, pila",49.314018,16.248835
